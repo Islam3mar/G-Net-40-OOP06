@@ -6,6 +6,7 @@ using System.Numerics;
 using System.Reflection.Metadata;
 using System.Security.Principal;
 using System.Threading.Channels;
+using G_Net_40_OOP06.Classes;
 using static System.Net.Mime.MediaTypeNames;
 using static System.Net.WebRequestMethods;
 using static System.Runtime.InteropServices.JavaScript.JSType;
@@ -299,7 +300,56 @@ namespace G_Net_40_OOP06
 
 
 
+            #region Part 02
 
+            //// Part 02 : Practical (Extending the Movie Ticket Booking System)
+
+            //Projector projector = new Projector();
+            //Cinema cinema1 = new Cinema("Cinema 1", projector);
+
+            //cinema1.OpenCinema();
+
+            //// a. Plain Ticket cannot be created — compiler prevents it
+            //// Ticket t = new Ticket("Test", 100);  // ERROR: Cannot create an instance of the abstract class 'Ticket'
+
+            //// b. Create one of each ticket type + book all
+            //StandardTicket ticket1 = new StandardTicket("Inception", 80, "A5");
+            //VIPTicket ticket2 = new VIPTicket("Avengers", 200, true);
+            //IMAXTicket ticket3 = new IMAXTicket("Dune", 130, true);
+
+            //ticket1.Book();
+            //ticket2.Book();
+            //ticket3.Book();
+
+            //// c. Add to cinema and print through Cinema.Reporting
+            //cinema1.AddTicket(ticket1);
+            //cinema1.AddTicket(ticket2);
+            //cinema1.AddTicket(ticket3);
+
+            //Console.WriteLine();
+            //cinema1.PrintAllTickets();
+
+            //// d. Polymorphism: loop through Ticket[] and call abstract method
+            //Ticket[] tickets = { ticket1, ticket2, ticket3 };
+
+            //Console.WriteLine("\n--- Polymorphism: Final Price per Ticket ---");
+            //foreach (Ticket t in tickets)
+            //{
+            //    Console.WriteLine($"{t.GetType().Name} => Final Price: {t.CalculateFinalPrice():F2}");
+            //}
+
+            //// e. Extension method: receipt
+            //Console.WriteLine("\n--- Extension Method: Receipt ---");
+            //Console.WriteLine(ticket2.GenerateReceipt());
+
+            //// f. Extension method: total revenue
+            //Console.WriteLine("\n--- Extension Method: Total Revenue ---");
+            //Console.WriteLine($"Total Revenue: {tickets.GetTotalRevenue():F2}");
+
+            //// g. Close cinema
+            //cinema1.CloseCinema();
+
+            #endregion
         }
     }
 }
